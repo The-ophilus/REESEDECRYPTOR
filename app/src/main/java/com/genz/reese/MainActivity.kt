@@ -49,7 +49,7 @@ class MainActivity : Activity() {
         password = EditText(this).apply {
             hint = "Enter the file password"
             inputType = 0x00000081
-            singleLine = true
+            setSingleLine(true)
             setPadding(dp(12), dp(8), dp(12), dp(8))
             setBackgroundColor(0xFFFFFFFF.toInt())
         }
